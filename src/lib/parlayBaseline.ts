@@ -53,6 +53,17 @@ const WEEKLY_RESULTS: Record<number, Record<string, Tally>> = {
     '3rd down surprise punt': { wins: 1, losses: 0 }, // James Cook ATD (74-yd run)
     'just happy to be here': { wins: 0, losses: 1 }, // Tyler Warren 40+ rec yds (1)
   },
+  11: {
+    "'22, '24 league champion": { wins: 0, losses: 1 }, // Luther Burden 4+ rec (2)
+    'bills simp': { wins: 1, losses: 0 }, // James Cook 80+ rush yds (89)
+    'gurleys gone wild': { wins: 1, losses: 0 }, // Josh Allen 200+ pass yds (304)
+    'kenneth walk-tuah iii': { wins: 1, losses: 0 }, // Panthers ML (35-33)
+    'dawg check': { wins: 1, losses: 0 }, // Emmett Johnson 60+ rush yds (105)
+    'bonnie bloom': { wins: 1, losses: 0 }, // Swift ATD (1 rec TD)
+    'joe buck yourself': { wins: 1, losses: 0 }, // Lions ML (31-21)
+    'eazy breecey': { wins: 0, losses: 1 }, // Monangai 40+ rush yds (18)
+    'just happy to be here': { wins: 1, losses: 0 }, // Cowboys ML (51-30)
+  },
 };
 
 function normalize(name: string): string {
