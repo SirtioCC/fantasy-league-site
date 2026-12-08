@@ -73,6 +73,18 @@ const WEEKLY_RESULTS: Record<number, Record<string, Tally>> = {
     'joe buck yourself': { wins: 1, losses: 0 }, // JSN ATD (56-yd rec TD)
     '3rd down surprise punt': { wins: 1, losses: 0 }, // Jets ML (23-12)
   },
+  13: {
+    "'22, '24 league champion": { wins: 1, losses: 0 }, // Christian Watson 4+ rec (4)
+    'bills simp': { wins: 0, losses: 1 }, // Bengals -2.5 (lost 27-10)
+    'gurleys gone wild': { wins: 0, losses: 1 }, // Chuba Hubbard ATD (0 TD)
+    'kenneth walk-tuah iii': { wins: 0, losses: 1 }, // Commanders ML (lost 27-20)
+    'dawg check': { wins: 1, losses: 0 }, // Packers ML (33-20)
+    'bonnie bloom': { wins: 1, losses: 0 }, // Gibbs ATD (1 rush TD)
+    'joe buck yourself': { wins: 1, losses: 0 }, // Lions ML (20-12)
+    'eazy breecey': { wins: 0, losses: 1 }, // Monangai ATD (0 TD)
+    '3rd down surprise punt': { wins: 1, losses: 0 }, // Jonah Coleman 60+ rush yds (90)
+    'just happy to be here': { wins: 0, losses: 1 }, // Eagles ML (lost 39-38)
+  },
 };
 
 function normalize(name: string): string {
